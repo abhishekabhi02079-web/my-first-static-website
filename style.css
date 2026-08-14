@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.top-babkground {
+    background-color: #3498db;
+    background-size: cover;
+    height: 100%;
+    text-align: center;
+}
+
+.header-head {
+    font-family: "Playfair Display";
+    font-size: 30px;
+    color: #ffffff;
+    padding-top: 20px;
+}
+
+.nav {
+    padding-top: 8px;
+    padding-bottom: 10px;
+    list-style-type: none;
+}
+
+.nav-list {
+    font-family: "Playfair Display";
+    font-size: 14px;
+    color: white;
+}
+
+.main-container {
+    background-color: white;
+    background-size: cover;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #e0e0e0;
+    margin: 10px;
+}
+
+.main-heading {
+    color: #3498db;
+    font-family: "Playfair Display";
+    font-size: 26px;
+    font-weight: bold;
+    padding-top: 10px;
+    padding-left: 20px;
+}
+
+.para {
+    font-family: "Lobster";
+    font-size: 15px;
+    color: #777777;
+    padding-left: 20px;
+}
+
+.sub-para {
+    font-family: "Playfair Display";
+    font-size: 16px;
+    font-weight: bold;
+    padding-left: 20px;
+}
+
+.sub-head {
+    font-family: "Lobster";
+    font-size: 28px;
+    font-style: italic;
+    padding-top: 10px;
+    padding-left: 20px;
+}
+
+.Highlight-list {
+    font-family: "Playfair Display";
+    font-size: 16px;
+    font-weight: bold;
+    padding: 2px;
+}
+
+.img {
+    padding-left: 20px;
+    padding-top: 0px;
+}
+
+.audio {
+    padding-left: 20px;
+    padding-top: 0px;
+}
+
+.last-para {
+    font-family: "Playfair Display";
+    font-size: 16px;
+    font-weight: bold;
+    padding-left: 20px;
+}
+
+.bottom-container {
+    background-color: white;
+    background-size: cover;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #e0e0e0;
+    margin: 10px;
+}
+
+.bottom-head {
+    color: #777777;
+    font-family: "Lobster";
+    font-size: 28px;
+    font-style: italic;
+    padding-left: 20px;
+}
+
+.bottom-para-list {
+    color: #777777;
+    font-family: "Playfair Display";
+    font-size: 16px;
+    font-weight: bold;
+    padding-left: 20px;
+}
+
+.bottom-list {
+    color: #777777;
+    font-family: "Playfair Display";
+    font-size: 16px;
+    font-weight: bold;
+    padding: 2px;
+}
+
+.footer-bg {
+    background-color: #3498db;
+    background-size: cover;
+    height: 100%;
+    text-align: center;
+}
+
+.footer-content {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: bold;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
